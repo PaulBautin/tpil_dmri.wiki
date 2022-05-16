@@ -1,11 +1,11 @@
 Welcome to the tpil_dmri wiki!
 
-# Run on compute canada
+# Compute Canada
 
 First you must connect to compute canada with command `ssh userID@graham.computecanada.ca`
 
 ## Loading a Python module
-then make sure you have the right python version installed
+the first step is to make sure you have the right python version installed
 
 `module avail python`
 
