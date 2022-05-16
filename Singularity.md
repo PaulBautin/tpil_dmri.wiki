@@ -1,3 +1,5 @@
+Singularity is used to package scientific software and deploy that package to different clusters having the same environment.
+
 # Workflow
 1. Create image file 
 `sudo singularity create [image]`
