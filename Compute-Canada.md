@@ -7,6 +7,12 @@ the first step is to make sure you have the right python version installed
 
 for example you can choose (python>3.6) ex: `module load python/3.7.4`
 
+## Loading Singularity
+
+To enable the use of Singularity on CC systems
+
+`module load singularity`
+
 ## Virtual environment
 
 With each version of python CC provides the virtualenv, Tit allows users to create virtual environments within which you can easily install Python packages.
