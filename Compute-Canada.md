@@ -26,3 +26,6 @@ You should also upgrade pip in the environment:
 To exit the virtual environment, simply enter the command deactivate: 
 
 `deactivate`
+
+## File transfer
+Globus is the preferred tool for transferring data between Compute Canada systems, and if it can be used, it should. 
