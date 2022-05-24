@@ -39,3 +39,7 @@ To check if it has been launched:
 `squeue -u <USER>`
 
 To quit the cluster: `exit`
+
+## Disk usage
+To analyse disk usage, use diskusage_report to see if you are at or over your quota: 
+`diskusage_report`
