@@ -1,4 +1,4 @@
-First you must connect to compute canada with command `ssh userID@graham.computecanada.ca`
+First you must connect to compute canada with command `ssh userID@graham.computecanada.ca`. To not type full command each time you can define a bash alias in $HOME/.bashrc : `alias graham="ssh userID@graham.computecanada.ca"`
 
 ## Loading a Python module
 the first step is to make sure you have the right python version installed
