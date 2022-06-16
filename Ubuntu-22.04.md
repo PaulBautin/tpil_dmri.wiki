@@ -1,13 +1,10 @@
 # Update and Upgrade Ubuntu
-`sudo apt update`
-
-`sudo apt -y upgrade`
-
-`sudo apt install ubuntu-restricted-extras`
-
-`sudo apt install -y build-essential libssl-dev libffi-dev python3-dev`
-
-`sudo apt install git`
+```sudo apt update
+sudo apt -y upgrade
+sudo apt install ubuntu-restricted-extras
+sudo apt install -y build-essential libssl-dev libffi-dev python3-dev
+sudo apt install git
+```
 
 # Miniconda
 Download latest miniconda linux installer from [website](https://docs.conda.io/en/latest/miniconda.html#linux-installers) and move to /tmp.
@@ -71,3 +68,22 @@ Download MI-Brain tarball from [Github repository releases](https://github.com/i
 It is now possible to place MI-Brain in HOME directory with command: `mv MI-Brain-2020.04.09_r2e0ff5-linux-x86_64 ~/MI-Brain` 
 
 To accelerate opening add mibrain alias to .bashrc: `alias mibrain="bash ~/MI_Brain/MI-Brain.sh"`
+
+# ANTs
+To install ANTs, cmake must first be installed
+`conda install cmake`
+
+It is then possible to use cmake to configure, build and install ANTs by running commands:
+```git clone https://github.com/ANTsX/ANTs.git
+mkdir build
+cd build
+cmake -DCMAKE_INSTALL_PREFIX=/opt/ANTs ../ANTs
+make
+cd ANTS-build
+make install
+```
+Assuming your install prefix was /opt/ANTs, there will now be a binary directory /opt/ANTs/bin, containing the ANTs executables and scripts.
+```
+export ANTSPATH=/opt/ANTs/bin/
+export PATH=${ANTSPATH}:$PATH
+```
