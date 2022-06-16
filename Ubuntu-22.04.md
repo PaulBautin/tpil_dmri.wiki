@@ -47,3 +47,20 @@ You can temporarily switch to a specific version of Nextflow by prefixing the ne
 
 # Singularity
 Install singularity with the debian package on the [Github repository releases](https://github.com/sylabs/singularity/releases) then run download folder: `sudo dpkg -i singularity-ce_3.10.0-jammy_amd64.deb`
+
+# Tractfoflow
+`git clone https://github.com/scilus/tractoflow.git` in directory scil
+
+`git clone https://github.com/scilus/containers-tractoflow.git` in directory scil
+
+`singularity build tractoflow_2_3_0_container_2_2_1.img singularity_tractoflow.def` in new directory containers
+
+
+# Directories
+Create directories in HOME: `mkdir tpil_dev scil_dev`
+
+Create directories in Documents: `mkdir tpil`
+
+Create directories in tpil: `mkdir admin data results reports misc manuscripts biblio conferences`
+
+All result and report files should be written under same format. Example: YYYY-MM-DD_tractoflow_output or YYYY-MM-DD_qc_rbx  
