@@ -33,3 +33,14 @@ Scilpy is the main library supporting research and development at the Sherbrooke
 `cd scilpy`
 
 `pip install -e .`
+
+# Nextflow
+Install java by running command: `sudo apt install default-jre` and `sudo apt install default-jdk`
+
+Download latest nextflow version (not edge version) from [Github releases](https://github.com/nextflow-io/nextflow/releases) 
+
+Make the binary executable on your system by running `chmod +x nextflow`.
+
+Optionally, move the nextflow file to a directory accessible by your $PATH variable (this is only required to avoid remembering and typing the full path to nextflow each time you need to run it). Example: `sudo mv ~/Downloads/nextflow /usr/local/bin`
+
+You can temporarily switch to a specific version of Nextflow by prefixing the nextflow command with the NXF_VER environment variable. For example: `NXF_VER=20.04.0 nextflow run`
