@@ -70,4 +70,4 @@ Download MI-Brain tarball from [Github repository releases](https://github.com/i
 
 It is now possible to place MI-Brain in HOME directory with command: `mv MI-Brain-2020.04.09_r2e0ff5-linux-x86_64 ~/MI-Brain` 
 
-To accelerate opening add mibrain alias to .bashrc: "alias mibrain="bash ~/MI_Brain/MI-Brain.sh"
+To accelerate opening add mibrain alias to .bashrc: `alias mibrain="bash ~/MI_Brain/MI-Brain.sh"`
