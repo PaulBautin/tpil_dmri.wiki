@@ -80,7 +80,7 @@ cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/ANTs ../ANTs
 make
 cd ANTS-build
-make install
+sudo make install
 ```
 Assuming your install prefix was /opt/ANTs, there will now be a binary directory /opt/ANTs/bin, containing the ANTs executables and scripts.
 ```
