@@ -4,6 +4,7 @@ sudo apt -y upgrade
 sudo apt install ubuntu-restricted-extras
 sudo apt install -y build-essential libssl-dev libffi-dev python3-dev
 sudo apt install git
+sudo apt install tree
 ```
 
 # Miniconda
@@ -101,3 +102,10 @@ To build singularity image run command: `sudo singularity build scilus_1.3.0.sif
 
 # DCM2BIDS
 Installation of dcm2bids can be done through conda (with new conda environment): `conda install -c conda-forge -n env_dcm2bids dcm2bids`
+
+Also install dcm2niix with conda (same environmnent): `conda install -c conda-forge dcm2niix`
+
+Create scaffolding with command: `dcm2bids_scaffold`
+
+In code create configuration file with command: `gedit dcm2bids_config.json`
+
