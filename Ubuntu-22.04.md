@@ -23,6 +23,8 @@ You can activate your new environment by typing: `conda activate env_scil` and d
 
 To remove conda environment deactivate and type: `conda remove --name env_scil --all`
 
+To list all environments type: `conda info --envs`
+
 # Scilpy
 Scilpy is the main library supporting research and development at the Sherbrooke Connectivity Imaging Lab.
 
