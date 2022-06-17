@@ -91,3 +91,10 @@ export PATH=${ANTSPATH}:$PATH
 Install Fsleyes as part of FSL or install with conda (with an independant environment) by typing: `conda install -c conda-forge -n env_fsleyes fsleyes`
 
 To speed up the launching add alias to .bashrc: `alias fsleyes="conda activate env_fsleyes && fsleyes"`
+
+# dMRI QC
+Quality control can be run with dmriqc_flow [github repository](https://github.com/scilus/dmriqc_flow)
+
+Clone dmriqc_flow github repository with command: `git clone https://github.com/scilus/dmriqc_flow.git` in scil_dev
+
+To build singularity image run command: `sudo singularity build scilus_1.3.0.sif docker://scilus/scilus:1.3.0` in scil_dev/containers
