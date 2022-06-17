@@ -87,3 +87,5 @@ Assuming your install prefix was /opt/ANTs, there will now be a binary directory
 export ANTSPATH=/opt/ANTs/bin/
 export PATH=${ANTSPATH}:$PATH
 ```
+# Fsleyes
+Install Fsleyes as part of FSL or install with conda by typing: `conda install -c conda-forge fsleyes`
