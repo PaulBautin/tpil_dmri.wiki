@@ -88,4 +88,6 @@ export ANTSPATH=/opt/ANTs/bin/
 export PATH=${ANTSPATH}:$PATH
 ```
 # Fsleyes
-Install Fsleyes as part of FSL or install with conda by typing: `conda install -c conda-forge fsleyes`
+Install Fsleyes as part of FSL or install with conda (with an independant environment) by typing: `conda install -c conda-forge -n env_fsleyes fsleyes`
+
+To speed up the launching add alias to .bashrc: `alias fsleyes="conda activate env_fsleyes && fsleyes"`
