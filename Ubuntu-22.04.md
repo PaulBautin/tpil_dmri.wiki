@@ -98,3 +98,6 @@ Quality control can be run with dmriqc_flow [github repository](https://github.c
 Clone dmriqc_flow github repository with command: `git clone https://github.com/scilus/dmriqc_flow.git` in scil_dev
 
 To build singularity image run command: `sudo singularity build scilus_1.3.0.sif docker://scilus/scilus:1.3.0` in scil_dev/containers
+
+# DCM2BIDS
+Installation of dcm2bids can be done through conda (with new conda environment): `conda install -c conda-forge -n env_dcm2bids dcm2bids`
