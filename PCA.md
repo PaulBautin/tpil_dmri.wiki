@@ -1,4 +1,4 @@
-Principal component analysis is commonly used for dimension reduction. As it names suggests it applies a change of basis on the data to reduce the number of parameters (or components) and keeping the maximal amount of information. It is commonly used in machine learning to reduce the computation time.
+Principal component analysis is commonly used for dimension reduction. An usage tutorial can be found on [scikit website](https://scikit-learn.org/stable/modules/decomposition.html#pca).
 
 In this study we developed multiple PCA metrics:
 
