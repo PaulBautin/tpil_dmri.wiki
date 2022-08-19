@@ -21,3 +21,8 @@ You are now ready to build a configuration file. An example for our dataset can 
 To run dcm2bids conversion we have created a script (present in this repository) that renames files before running dcm2bids. Run command:
 
 `bash code/run_dicom_bids.sh`
+
+For our dataset:
+- remove subject 18
+- subjects 37, 39, 8 have only visit v1
+- subject 16 has only visit v1 and v2 
