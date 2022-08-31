@@ -11,6 +11,7 @@ All participants were imaged using a 3.0 T MRI scanner (Philips Ingenia, Siemens
 * Age ≥ 18 ans 
 * Has had CLBP for more than 16 weeks (4 months), with pain (with poor irradiation) towards the buttock or lower 
 * Visual Analogue Scale score (VAS) ≥ 30 mm (maximum of 100 mm) within the last 24 hours 
+* Must not use medication. Example: cortisone infiltration in the last 2 years, chonic opiodes, antidepressants
 
 ## Brain Imaging Data Structure
 
