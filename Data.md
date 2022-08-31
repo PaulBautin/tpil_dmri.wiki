@@ -1,3 +1,5 @@
+## Protocol
+
 ## Brain Imaging Data Structure
 
 A tutorial on converting dicom files to BIDS format can be found at this [website](https://unfmontreal.github.io/Dcm2Bids/). 
