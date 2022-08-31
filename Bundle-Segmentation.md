@@ -1,6 +1,8 @@
-Bundle segmentation was done using rbx_flow, which is a fully automated and reproducible extension of dipy tool Recobundle.
+## ROI segmentation
+
 
 ## RecobundleX
+Automatic bundle segmentation was done using rbx_flow, which is a fully automated and reproducible pipeline based on the dipy tool Recobundle.
 ### To pay attention
 * If you download Ants it can be helpful to change the command `make -j 4` to `make -j 1` to not overflow RAM. Install with the following [instructions on GitHub](https://github.com/ANTsX/ANTs/wiki/Compiling-ANTs-on-Linux-and-Mac-OS) or on [NeuroDebian](https://neuro.debian.net/pkgs/ants.html) (this did not work for me because the package is not available for my distribution -- Ubuntu 20.04 Focal Fossa)
 * `scil_recognize_multi_bundles.py` use --outdir and not --output
