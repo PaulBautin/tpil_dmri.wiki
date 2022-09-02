@@ -1,0 +1,10 @@
+## Questions
+
+* The fODF metrics are computed using Single Shell Single Tissue Constrained Sperical Deconvolution (SSST-CSD) method. How come i can input multiple shells in Tractoflow with flag `--fodf_shells`?
+* Does the manual FRF need to be changed when using different fODF_shells?
+
+## Ideas
+
+* Using diffusion MRI for the spinal cord [application to pain](https://www.sciencedirect.com/science/article/pii/S1053811920309241?fbclid=IwAR1_ozsTHDwCpYWpga7-50AsQ-Uc3BmBXdFaH5YqnTwK4FFxBZEL_8oiDL0), [toolbox](https://www.researchgate.net/publication/316630544_HARDI_dMRI_imaging_of_cervical_spinal_cord)
+* Using diffusion MRI to enhance fMRI
+* Pushing the boundaries of connectivity with diffusion MRI
