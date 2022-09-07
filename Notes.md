@@ -5,6 +5,8 @@
 
 ### Pain
 * Does chronic pain develop in children and adolescents (Connection between limbic system and PFC is not as well estblished...)
+* Do certain genes correlate with chronic pain (genetic aspect of chronic pain..)
+* What is the role of the amygdala in chronic pain?
 
 ## Ideas
 
