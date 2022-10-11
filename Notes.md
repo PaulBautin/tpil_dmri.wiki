@@ -3,6 +3,7 @@
 * The fODF metrics are computed using Single Shell Single Tissue Constrained Sperical Deconvolution (SSST-CSD) method. How come i can input multiple shells in Tractoflow with flag `--fodf_shells`?
 * Does the manual FRF need to be changed when using different fODF_shells?
 * Should the Atlas be registered from FA template to FA subject or from T1-template to anisotropic power map (APM).
+* Is it interesting to change the FRF comparing CLBP patients and healthy controls because we the use fODF amplitude for AFD. 
 
 ### Pain
 * Does chronic pain develop in children and adolescents (Connection between limbic system and PFC is not as well estblished...)
