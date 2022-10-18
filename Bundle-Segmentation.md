@@ -1,5 +1,8 @@
 ## ROI segmentation
+Establishing correspondences across brains for the purposes of comparison and group analysis is almost universally done by registering images to one another either directly or via a template.
 
+1. De-skulling aids volume registration methods.
+2. Custom-made optimal average templates improve registration over direct pairwise registration.
 
 ## RecobundleX
 Automatic bundle segmentation was done using rbx_flow, which is a fully automated and reproducible pipeline based on the dipy tool Recobundle.
