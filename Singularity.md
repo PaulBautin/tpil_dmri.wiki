@@ -14,3 +14,13 @@ Singularity is used to package scientific software and deploy that package to di
 * `singularity run [image]`
 
 * `./image`
+
+## How to build singularity image on CC:
+
+Enter command line: `singularity remote login`
+
+Then enter access token from: https://cloud.sylabs.io/dashboard
+
+This will allow to build singularity image without sudo using command
+
+singularity build --remote <fname>.img <fname>.def
