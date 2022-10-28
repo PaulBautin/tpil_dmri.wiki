@@ -12,3 +12,12 @@ Automatic bundle segmentation was done using rbx_flow, which is a fully automate
 
 ### Nextflow
 RecobundleX can be run using a nextflow pipeline called `rbx_flow` that can be found [here](https://github.com/scilus/rbx_flow). It is important to note that it must be run with singularity DSL1 because ``Operator `into` has been deprecated -- it's not available in DSL2 syntax``. To use DSL1 run command `export NXF_DEFAULT_DSL=1`
+
+## Our pipeline (bundle_segmentation original)
+
+Nextflow pipeline:
+1. Register Atlas to reference image: brainnetome atlas is sent to subject space. To compute transformation from atlas space to subject space we register 'FSL_HCP1065_FA_1mm' to the subject's native map. We then apply transformation (affine + warp) on Brainnetome atlas with generic_label interpolation. 
+2. Create masks of mPFC and NA: these are the ROIs for filtering the tractogram based on the atlas
+3. Filter tractogram:  remove fibers that do not join both ROIs and remaining outliers
+4. Compute centroid: important step for tractometry
+ 
