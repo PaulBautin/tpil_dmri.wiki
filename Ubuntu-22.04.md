@@ -17,7 +17,7 @@ You can now run the script: `bash anaconda.sh` and say yes to everything
 
 You can now activate the installation by sourcing the ~/.bashrc file: `source ~/.bashrc`
 
-You can now create a conda environment: `conda create --name env_scil python=3.7`
+You can now create a conda environment (to look up available python versions type: `conda search python`): `conda create --name env_scil python=3.7`
 
 You can activate your new environment by typing: `conda activate env_scil` and deactivate by typing: `conda deactivate`
 
@@ -57,7 +57,7 @@ Install singularity with the debian package on the [Github repository releases](
 
 
 # Directories
-Create directories in HOME: `mkdir tpil_dev scil_dev`
+Create directories in HOME: `mkdir dev_tpil dev_scil`
 
 Create directories in Documents: `mkdir tpil`
 
