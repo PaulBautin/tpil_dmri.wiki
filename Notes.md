@@ -20,3 +20,4 @@
 * Using diffusion MRI to enhance fMRI
 * Pushing the boundaries of connectivity with diffusion MRI
 * NAC sub-division
+* Using neuromaps for structural and functional interpretation of brain maps
