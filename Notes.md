@@ -6,7 +6,7 @@
 * Is it interesting to change the FRF comparing CLBP patients and healthy controls because we the use fODF amplitude for AFD. 
 
 ### Registration
-* Should ROI segmentation for bundle segmentation be done with Freesurfer (surface based parcellation) or ANTs (volume based parcellation)? 
+* Should ROI segmentation for bundle segmentation be done with Freesurfer (surface based parcellation) or ANTs (volume based parcellation)? [article](https://www.pnas.org/doi/10.1073/pnas.1801582115)
 * NAC sub-divisions do not have the same function in pain encoding. Could subdividing be possible to extract only relevant bundle?
 
 ### Pain
