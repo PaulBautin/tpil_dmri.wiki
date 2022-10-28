@@ -111,3 +111,21 @@ Create scaffolding with command: `dcm2bids_scaffold`
 
 In code create configuration file with command: `gedit dcm2bids_config.json`
 
+# Datalad
+Installation of Datalad can be done with: `sudo apt-get install datalad`
+
+# Template flow
+The TemplateFlow Archive aggregates all the templates for redistribution. The archive uses [DataLad](https://datalad.org/) to maintain all templates under version control. 
+* To install template flow with Datalad run command: `datalad install -r ///templateflow`. Usage example: 
+```
+cd templateflow
+datalad get -r tpl-MNI152NLin2009cAsym
+```
+
+* To install template flow with Python run command: `python3 -m pip install templateflow` Usage example:  
+```
+from templateflow import api as tflow
+tflow.get('MNI152NLin6Asym', desc=None, resolution=1, suffix='T1w', extension='nii.gz')
+```
+
+
