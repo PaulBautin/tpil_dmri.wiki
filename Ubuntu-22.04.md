@@ -128,4 +128,8 @@ from templateflow import api as tflow
 tflow.get('MNI152NLin6Asym', desc=None, resolution=1, suffix='T1w', extension='nii.gz')
 ```
 
+# Git
+
+To execute a git pull from a different directory run command: `git -C <git_dir> pull`
+
 
