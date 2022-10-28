@@ -5,6 +5,10 @@
 * Should the Atlas be registered from FA template to FA subject or from T1-template to anisotropic power map (APM).
 * Is it interesting to change the FRF comparing CLBP patients and healthy controls because we the use fODF amplitude for AFD. 
 
+### Registration
+* Should ROI segmentation for bundle segmentation be done with Freesurfer (surface based parcellation) or ANTs (volume based parcellation)? 
+* NAC sub-divisions do not have the same function in pain encoding. Could subdividing be possible to extract only relevant bundle?
+
 ### Pain
 * Does chronic pain develop in children and adolescents (Connection between limbic system and PFC is not as well estblished...)
 * Do certain genes correlate with chronic pain (genetic aspect of chronic pain..)
@@ -15,3 +19,4 @@
 * Using diffusion MRI for the spinal cord [application to pain](https://www.sciencedirect.com/science/article/pii/S1053811920309241?fbclid=IwAR1_ozsTHDwCpYWpga7-50AsQ-Uc3BmBXdFaH5YqnTwK4FFxBZEL_8oiDL0), [toolbox](https://www.researchgate.net/publication/316630544_HARDI_dMRI_imaging_of_cervical_spinal_cord)
 * Using diffusion MRI to enhance fMRI
 * Pushing the boundaries of connectivity with diffusion MRI
+* NAC sub-division
