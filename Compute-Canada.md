@@ -43,3 +43,16 @@ To quit the cluster: `exit`
 ## Disk usage
 To analyse disk usage, use diskusage_report to see if you are at or over your quota: 
 `diskusage_report`
+
+## Interactive job
+To request interactive processors, use: 
+`salloc --time=DD-HH:MM --mem-per-cpu=<number>G --ntasks=<number> --account=<your_account>`
+
+## Set the OMP_NUM_THREADS appropriately
+```
+if [ -z "${SLURM_CPUS_PER_TASK+x}" ]; then
+    export OMP_NUM_THREADS=1
+else
+    export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK}
+fi
+```
