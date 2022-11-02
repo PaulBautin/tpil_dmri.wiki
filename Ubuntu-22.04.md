@@ -101,4 +101,12 @@ tflow.get('MNI152NLin6Asym', desc=None, resolution=1, suffix='T1w', extension='n
 
 To execute a git pull from a different directory run command: `git -C <git_dir> pull`
 
+# Globus
+
+Globus Connect Personal enables you to share and transfer files to and from your Linux laptop or desktop computer.
+
+Open a terminal and find: `cd globusconnectpersonal-x.y.z`
+
+Then run command: `./globusconnectpersonal`
+
 
