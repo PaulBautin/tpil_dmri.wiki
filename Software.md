@@ -41,7 +41,20 @@ Optionally, move the nextflow file to a directory accessible by your $PATH varia
 You can temporarily switch to a specific version of Nextflow by prefixing the nextflow command with the NXF_VER environment variable. For example: `NXF_VER=20.04.0 nextflow run`
 
 ### Singularity
+Singularity is used to package scientific software and deploy that package to different clusters having the same environment.
+
 Install singularity with the debian package on the [Github repository releases](https://github.com/sylabs/singularity/releases) then run download folder: `sudo dpkg -i singularity-ce_3.10.0-jammy_amd64.deb`
+
+#### How to build singularity image on CC
+
+Enter command line: `singularity remote login`
+
+Then enter access token from: https://cloud.sylabs.io/dashboard
+
+This will allow to build singularity image without sudo using command
+
+singularity build --remote <fname>.img <fname>.def
+
 
 ### Directories
 Create directories in HOME: `mkdir dev_tpil dev_scil`
