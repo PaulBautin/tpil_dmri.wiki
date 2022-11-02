@@ -34,6 +34,8 @@ Scilpy is the main library supporting research and development at the Sherbrooke
 
 `pip install -e .`
 
+(Installation of scipy requires `sudo apt-get install gfortran`)
+
 # Nextflow
 Install java by running command: `sudo apt install default-jre` and `sudo apt install default-jdk`
 
