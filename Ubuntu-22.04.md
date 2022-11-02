@@ -25,17 +25,6 @@ To remove conda environment deactivate and type: `conda remove --name env_scil -
 
 To list all environments type: `conda info --envs`
 
-# Scilpy
-Scilpy is the main library supporting research and development at the Sherbrooke Connectivity Imaging Lab.
-
-`git clone https://github.com/scilus/scilpy.git`
-
-`cd scilpy`
-
-`pip install -e .`
-
-(Installation of scipy requires `sudo apt-get install gfortran`)
-
 # Nextflow
 Install java by running command: `sudo apt install default-jre` and `sudo apt install default-jdk`
 
@@ -50,14 +39,6 @@ You can temporarily switch to a specific version of Nextflow by prefixing the ne
 # Singularity
 Install singularity with the debian package on the [Github repository releases](https://github.com/sylabs/singularity/releases) then run download folder: `sudo dpkg -i singularity-ce_3.10.0-jammy_amd64.deb`
 
-# Tractfoflow
-`git clone https://github.com/scilus/tractoflow.git` in directory scil
-
-`git clone https://github.com/scilus/containers-tractoflow.git` in directory scil
-
-`singularity build tractoflow_2_3_0_container_2_2_1.img singularity_tractoflow.def` in new directory containers
-
-
 # Directories
 Create directories in HOME: `mkdir dev_tpil dev_scil`
 
@@ -66,13 +47,6 @@ Create directories in Documents: `mkdir tpil`
 Create directories in tpil: `mkdir admin data results reports misc manuscripts biblio conferences`
 
 All result and report files should be written under same format. Example: `YYYY-MM-DD_tractoflow_output` or `YYYY-MM-DD_qc_rbx`  
-
-# MI-Brain
-Download MI-Brain tarball from [Github repository releases](https://github.com/imeka/mi-brain/releases/tag/2020.04.09) then extract with command: `tar –xvzf MI-Brain-2020.04.09_r2e0ff5-linux-x86_64.tar.gz`
-
-It is now possible to place MI-Brain in HOME directory with command: `mv MI-Brain-2020.04.09_r2e0ff5-linux-x86_64 ~/MI-Brain` 
-
-To accelerate opening add mibrain alias to .bashrc: `alias mibrain="bash ~/MI_Brain/MI-Brain.sh"`
 
 # ANTs
 To install ANTs, cmake must first be installed
@@ -96,13 +70,6 @@ export PATH=${ANTSPATH}:$PATH
 Install Fsleyes as part of FSL or install with conda (with an independant environment) by typing: `conda install -c conda-forge -n env_fsleyes fsleyes`
 
 To speed up the launching add alias to .bashrc: `alias fsleyes="conda activate env_fsleyes && fsleyes"`
-
-# dMRI QC
-Quality control can be run with dmriqc_flow [github repository](https://github.com/scilus/dmriqc_flow)
-
-Clone dmriqc_flow github repository with command: `git clone https://github.com/scilus/dmriqc_flow.git` in scil_dev
-
-To build singularity image run command: `sudo singularity build scilus_1.3.0.sif docker://scilus/scilus:1.3.0` in scil_dev/containers
 
 # DCM2BIDS
 Installation of dcm2bids can be done through conda (with new conda environment): `conda install -c conda-forge -n env_dcm2bids dcm2bids`
