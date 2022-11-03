@@ -27,6 +27,13 @@ To remove conda environment deactivate and type: `conda remove --name env_scil -
 
 To list all environments type: `conda info --envs`
 
+To activate conda env in shell script use command:
+```
+source /home/pabaua/miniconda3/etc/profile.d/conda.sh
+conda init bash
+conda activate env_scil
+```
+
 ## Nextflow
 Install java by running command: `sudo apt install default-jre` and `sudo apt install default-jdk`
 
