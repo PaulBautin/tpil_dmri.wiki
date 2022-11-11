@@ -21,3 +21,4 @@
 * Looking into connectivity with diffusion MRI. [Connectflow](https://github.com/scilus/connectoflow)
 * NAC parcellation because NAC sub-divisions do not have the same function in pain encoding.
 * Using neuromaps for structural and functional interpretation of brain maps. [Neuromaps](https://github.com/netneurolab/neuromaps)
+* Relate neurotransmitter receptors and transporters to patterns of cortical abnormality
