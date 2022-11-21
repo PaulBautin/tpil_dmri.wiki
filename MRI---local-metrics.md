@@ -1,0 +1,12 @@
+Local diffusion MRI metrics were computed for every subject on DWI images using 4 different local reconstruction models:
+## Diffusion Tensor Imaging (DTI)
+DTI metrics computations are implemented directly in _TractoFlow_ using `dipy.reconst.dti` ([tutorial](https://dipy.org/documentation/1.5.0/examples_built/reconst_dti/#example-reconst-dti)) and are based on the reconstruction of the diffusion signal with a tensor model. In our case, using a b-value shell 1000 mm2/s the model estimates diffusion anisotropy metrics using a weighted least squares single-tensor fit. 
+
+## FreeWater
+Freewater and freewater corrected DTI metrics are computed in the _freewater_flow_ pipeline and are based on the separation of the diffusion signal contributions from freewater and the rest with a bi-tensor model. In our case, using b-value shells 300 and 1000 mm2/s the model estimates freewater water fraction using Accelerated Microstructure Imaging via Convex Optimization (AMICO).
+
+## Neurite Orientation Distribution Density Imaging (NODDI) 
+NODDI metrics are computed with the noddi_flow pipeline and are based on the reconstruction of the WM microstructure with a 3 compartment model: intra-cellular, extra-cellular, and CSF compartments. In our case, using b-value shells 300, 1000 and 2000 mm2/s the model estimates an orientation dispersion index also using Accelerated Microstructure Imaging via Convex Optimization (AMICO). 
+
+## Fiber Orientation Distribution Function (fODF) 
+fODF metrics computations are implemented directly in _TractoFlow_ using `dipy.reconst.csdeconv` ([tutorial](https://dipy.org/documentation/1.5.0/examples_built/reconst_csd/#example-reconst-csd)) and are based on the reconstruction of the fODF with constrained spherical deconvolution. In our case, using b-value shells 1000 and 2000 mm2/s the model estimates the fODFs by applying a constrained spherical deconvolution on ODFs using a single by default (manually entered) fiber response function.
