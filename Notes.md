@@ -6,7 +6,7 @@
 * Is it interesting to change the FRF comparing CLBP patients and healthy controls (multiple subject studies)?
 
 ### Registration
-* Should ROI segmentation for bundle segmentation be done with Freesurfer (surface based parcellation) or ANTs (volume based parcellation)? [article](https://www.pnas.org/doi/10.1073/pnas.1801582115)? Sould [SET](https://www.sciencedirect.com/science/article/pii/S1053811917310583) be used?
+* Should ROI segmentation for bundle segmentation be done with Freesurfer (surface based parcellation) or ANTs (volume based parcellation)? [article](https://www.pnas.org/doi/10.1073/pnas.1801582115)? Sould [SET](https://www.sciencedirect.com/science/article/pii/S1053811917310583) be used? It is not optimal to use T1_warped in Freesurfer because the T1_warped has diffusion deformations and artifacts.
 * NAC sub-divisions do not have the same function in pain encoding. Could subdividing be possible to extract only relevant bundle? Yes, but is the NAC subdivion to small for relevant tractometry analysis?
 
 ### Pain
