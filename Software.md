@@ -203,3 +203,7 @@ neurodocker generate singularity \
 It is then possible to create a singularity image:
 'singularity build tpil_freesurfer_730.img tpil_freesurfer_730.def'
 
+## niprep
+### smriprep
+Singularity installation `singularity build smriprep_img.simg docker://nipreps/smriprep`
+
