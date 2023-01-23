@@ -39,3 +39,16 @@ IRSC
 FRQS
 FRQNT
 CNS
+
+# comité de mentorat
+Connectivity: 
+* try to keep about 30 to 50 % of connections
+* Use PFT for connectflow
+* Add brainstem (and missing ROI) to brainnetome
+
+Parcel-to-parcel:
+* Create average bundle and visualize
+* Compute volume of the mPFC and NAcc segmentation
+* Re-segment bundle in 10 to 20 sections 
+
+
