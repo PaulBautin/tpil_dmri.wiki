@@ -25,6 +25,17 @@
 * scil_evaluate_connectivity_pairwise_agreement_measures.py​
 * Compare methods (Parcellation, aggregation parameters, BST, registration for similarity metric computation, COMMIT)
 
+### Connectivity: 
+* try to keep about 30 to 50 % of connections
+* Use PFT for connectflow
+* Add brainstem (and missing ROI) to brainnetome
+
+### Parcel-to-parcel:
+* Create average bundle and visualize
+* Compute volume of the mPFC and NAcc segmentation
+* Re-segment bundle in 10 to 20 sections 
+
+
 ## Ideas
 * Using diffusion MRI for the spinal cord [application to pain](https://www.sciencedirect.com/science/article/pii/S1053811920309241?fbclid=IwAR1_ozsTHDwCpYWpga7-50AsQ-Uc3BmBXdFaH5YqnTwK4FFxBZEL_8oiDL0), [toolbox](https://www.researchgate.net/publication/316630544_HARDI_dMRI_imaging_of_cervical_spinal_cord)
 * NAC parcellation because NAC sub-divisions do not have the same function in pain encoding. [shell-core dichotomy](https://onlinelibrary.wiley.com/doi/10.1002/hbm.23636)
@@ -39,16 +50,5 @@ IRSC
 FRQS
 FRQNT
 CNS
-
-# comité de mentorat
-Connectivity: 
-* try to keep about 30 to 50 % of connections
-* Use PFT for connectflow
-* Add brainstem (and missing ROI) to brainnetome
-
-Parcel-to-parcel:
-* Create average bundle and visualize
-* Compute volume of the mPFC and NAcc segmentation
-* Re-segment bundle in 10 to 20 sections 
 
 
