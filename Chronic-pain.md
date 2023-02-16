@@ -15,3 +15,10 @@ Pain can alter adult hippocampal neurogenesis. Notably, proliferation of the neu
 Structure function change in glia
 Post-mortem analysis, showed that only patients with painful neuropathy showed increased astrocyte proliferation and activation. Recently, integrated PET-MRI studies show higher TPSO-uptake in the thalamus and the somatosensory cortex. Finally, genetically induced ablation of oligodendrocyte in mice evokes classical symptoms of neuropathic pain long before demyelation. This is important in light of the white-matter tract defects and maladaptive regenerative plasticity observed in chronic pain.
 
+
+Tau protein could play an important role in the development of cognitive impairment associated with chronic pain. In fact it is thought that chronic pain leads to the accumulation of pathological forms of tau protein in the hippocampus, resulting in neuronal atrophy and cognitive impairment.
+
+Neuroinflammation and microgliosis are also thought to affect the areas of the brain involved in emotional and cognitive components of pain. Free-water fraction (FW) and apparent fiber density (AFD) are two recently developed diffusion MRI (DMRI) white matter (WM) measures associated with neuroinflammation. 
+Further investigation and correlation using PET scan could be of interest. Notably, several studies have underlined the potential of Diffusion MRI to investigate the glymphatic system
+
+
