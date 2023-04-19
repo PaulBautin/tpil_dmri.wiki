@@ -75,7 +75,8 @@ To install ANTs, cmake must first be installed
 `conda install cmake`
 
 It is then possible to use cmake to configure, build and install ANTs by running commands:
-```git clone https://github.com/ANTsX/ANTs.git
+```
+git clone https://github.com/ANTsX/ANTs.git
 mkdir build
 cd build
 cmake -DCMAKE_INSTALL_PREFIX=/opt/ANTs ../ANTs
