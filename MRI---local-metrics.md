@@ -1,6 +1,6 @@
 Local diffusion MRI metrics were computed for every subject on DWI images using 4 different local reconstruction models:
 ## Diffusion Tensor Imaging (DTI)
-DTI metrics computations are implemented directly in _TractoFlow_ using `dipy.reconst.dti` ([tutorial](https://dipy.org/documentation/1.5.0/examples_built/reconst_dti/#example-reconst-dti)) and are based on the reconstruction of the diffusion signal with a tensor model. In our case, using a b-value shell 1000 mm2/s the model estimates diffusion anisotropy metrics using a weighted least squares single-tensor fit. 
+DTI metrics computations are implemented directly in _TractoFlow_ using `dipy.reconst.dti` ([tutorial](https://dipy.org/documentation/1.5.0/examples_built/reconst_dti/#example-reconst-dti)) and are based on the reconstruction of the diffusion signal with a tensor model [quality control metrics: (Tournier, 2011)](https://doi.org/10.1002/mrm.22924). In our case, using a b-value shell 1000 mm2/s the model estimates diffusion anisotropy metrics using a weighted least squares single-tensor fit. 
 
 ## FreeWater
 Freewater and freewater corrected DTI metrics are computed in the _freewater_flow_ pipeline and are based on the separation of the diffusion signal contributions from freewater and the rest with a bi-tensor model [(Pasternak, 2009)](https://doi.org/10.1002/mrm.22055). In our case, using b-value shells 300 and 1000 mm2/s the model estimates freewater water fraction using Accelerated Microstructure Imaging via Convex Optimization [(AMICO)](https://github.com/daducci/AMICO). 
