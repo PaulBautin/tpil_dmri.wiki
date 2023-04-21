@@ -208,3 +208,12 @@ It is then possible to create a singularity image:
 ### smriprep
 Singularity installation `singularity build smriprep_img.simg docker://nipreps/smriprep`
 
+## Freesurfer
+Download latest release from [site](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads). It is recommend using the *.rpm packages to install freesurfer on CentOS/RedHat linux, the *.deb package for Ubuntu and and the *.pkg installer for MacOS. To speed up, add to bashrc the FREESURFER_HOME env variable that freesurfer relies on:
+```
+alias setupfs='source $FREESURFER_HOME/SetUpFreeSurfer.sh'
+```
+Do not forget to export SUBJECTS_DIR before running freesurfer. 
+```
+export SUBJECTS_DIR=/home/dev_tpil/freesurfer_results
+```
