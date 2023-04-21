@@ -1,5 +1,19 @@
 Brain parcellation was computed in two steps for every subject based on the Brainnetome atlas. First, gross cortical and subcortical parcellation was computed using FreeSurfer recon-all pipeline (version 7.2, run with 3 T data option) on the CBRAIN web based computing platform. Then, further brain region division was computed using freesurfer_flow according to the 249 parcel Brainnetome connectivity based atlas. 
 
+## Parcellation
+### group-average “hard” parcellations 
+(Schaefer et al., 2018), 
+
+### individual-specific “hard” parcellations 
+(Kong et al., 2021a), 
+
+### Individual-specific “soft” parcellation 
+(spatial independent component analysis with dual regression; Beckmann et al., 2009). 
+
+## Gradient
+## principal gradients 
+(Margulies et al., 2016)
+
 
 
 ## Brainnetome
