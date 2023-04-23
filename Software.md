@@ -192,17 +192,21 @@ neurodocker --help
 ```
 
 To use neurodocker with singularity first create a .def file with command
-(example: Freesurfer)
+(example: Ants, Freesurfer, FSL)
 ```
 neurodocker generate singularity \
-    --pkg-manager apt \
-    --base-image debian:buster-slim \
-    --freesurfer version=7.3.0 \
-    > tpil_freesurfer_730.def
+--pkg-manager apt \
+--base-image debian:stretch \
+--ants version=2.3.2 \
+--freesurfer version=7.3.1 \
+--fsl version=6.0.5.1 \
+> singularity_container
 ```
 
 It is then possible to create a singularity image:
-'singularity build tpil_freesurfer_730.img tpil_freesurfer_730.def'
+`sudo singularity build sing_container.sif singularity_container`
+
+La construction du container peut prendre plusieurs heures -- particulierement FSL step 2 (a roulé pendant 1 nuit entière)
 
 ## niprep
 ### smriprep
