@@ -206,7 +206,7 @@ neurodocker generate singularity \
 It is then possible to create a singularity image:
 `sudo singularity build sing_container.sif singularity_container`
 
-La construction du container peut prendre plusieurs heures -- particulierement FSL step 2 (a roulé pendant 1 nuit entière)
+La construction du container peut prendre plusieurs heures -- particulierement FSL step 2 (a roulé pendant 1 nuit entière). Maybe change `export ANTSPATH="/opt/ants-2.3.2/"` to `export ANTSPATH="/opt/ants-2.3.2/bin/"`
 
 ## niprep
 ### smriprep
