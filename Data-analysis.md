@@ -30,6 +30,7 @@ Is commonly used for dimension reduction. An usage tutorial can be found on [sci
 # Associative Techniques
 ## Canonical correlation analysis (CCA) 
 ## Partial least squares (PLS)
+**permutation sample**: In a permutation test, a new data set, called a permutation sample, is obtained by randomly reordering the rows (i.e., observations) of X and leaving Y unchanged. The PLSC model used to compute the fixed effect model is then recomputed for the permutation sample to obtain a new matrix of singular values. This procedure is repeated for a large number of permutation samples, say 1000 or 10,000. The set of all the singular values provides a sampling distribution of the singular values under the null hypothesis and, therefore can be used as a null hypothesis test.
 
 # Meta analysis techniques
 ## Neurosynth and BrainMap
