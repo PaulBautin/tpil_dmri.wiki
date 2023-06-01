@@ -20,3 +20,7 @@ The optimal weighted set of streamlines is determined so that the resulting weig
 
 ## COMMIT2
 Solves a global inverse problem to estimate a weight for each streamline by assuming a generative multi-compartment microstructure model for the measured data, which usually includes the intra- and extra-axonal spaces and free water. The global optimization problem is solved by using constant microstructure properties throughout each streamline trajectory
+
+# SC difference cause
+## Inflammation
+[Inflammation-Related Functional and Structural Dysconnectivity as a Pathway to Psychopathology](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(22)01715-2/fulltext)
