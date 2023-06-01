@@ -24,3 +24,6 @@ Solves a global inverse problem to estimate a weight for each streamline by assu
 # SC difference cause
 ## Inflammation
 [Inflammation-Related Functional and Structural Dysconnectivity as a Pathway to Psychopathology](https://www.biologicalpsychiatryjournal.com/article/S0006-3223(22)01715-2/fulltext)
+
+## Brain disorder impact
+[The connectomics of brain disorders](https://www.nature.com/articles/nrn3901)
