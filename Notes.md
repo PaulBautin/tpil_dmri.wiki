@@ -42,7 +42,10 @@
 * Using neuromaps for structural and functional interpretation of brain maps. [Neuromaps](https://github.com/netneurolab/neuromaps). Relate neurotransmitter receptors and transporters to patterns of cortical abnormality
 * Project all streamlines from the limbic system to the cortex, to map the structural connectivity differences in chronic pain patients. [Surface‐Based Connectivity Integration](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249904/)
 * Can structural connectivity predict functional chronic pain abnormalities + work from Masha? [NBS-predict](https://www.sciencedirect.com/science/article/pii/S1053811921008983#fig0001)
-* Look at connectivity from NAcc and mPFC.
+* Look at functional connectivity from NAcc and mPFC.
+* Use the brain state idea to investigate: (i) if there is a different fractional occupancy of certain states in chronic pain, (ii) those the state of pain reorganize (iii) Network control theory, if the pain state reorganizes then is it easier to attain (iv) idea of sensory vs cognitive state
+* Using personalized parcellation to go beyond canonical networks and look at the reconfiguration of each region (ex. region real-estate).
+* structural-functional coupling and epicenter phenomenon (regions that wire together die together).
 
 Bourses:
 
