@@ -16,3 +16,10 @@ When building a machine learning model, it is important to evaluate the trained 
 
 Working with non-scaled data will potentially force the algorithm to iterate more as we showed in the example above. There is also the catastrophic scenario where the number of required iterations is larger than the maximum number of iterations allowed by the predictor (controlled by the max_iter) parameter. Therefore, before increasing max_iter, make sure that the data are well scaled.
 
+### Choosing an encoding strategy
+
+Choosing an encoding strategy depends on the underlying models and the type of categories (i.e. ordinal vs. nominal):
+
+In general OneHotEncoder is the encoding strategy used when the downstream models are linear models while OrdinalEncoder is often a good strategy with tree-based models.
+
+
